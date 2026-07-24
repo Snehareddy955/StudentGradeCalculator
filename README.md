@@ -100,9 +100,9 @@ Grade : B
 
 Java Programming Intern – InternOrbit
 
-GitHub:github.com/Snehareddy955
+GitHub: https://github.com/Snehareddy955
 
-LinkedIn:linkedin.com/in/snehalatha-jillela12
+LinkedIn: https://www.linkedin.com/in/snehalatha-jillela12
 ---
 ## 📄 License
 
